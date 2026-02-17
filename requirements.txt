@@ -1,0 +1,13 @@
+# Azure Entra ID Secret Revocation Testing - Dependencies
+
+# MSAL (Microsoft Authentication Library)
+msal>=1.24.0
+
+# JWT token decoding
+PyJWT>=2.8.0
+
+# HTTP requests for API calls
+requests>=2.31.0
+
+# Optional: Environment variable management
+python-dotenv>=1.0.0
